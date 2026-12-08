@@ -1,4 +1,9 @@
 # R7EngineSuite
+
+NOTICE: this library is now severely outdated, alot of the files were moved to modules
+to reduce compiletimes.
+
+
 Header only libraries for R7 Engine Suite.
 feel free to tear it apart ,stare at it menacingly, repurpose it, 
 most importantly,learn off it.
